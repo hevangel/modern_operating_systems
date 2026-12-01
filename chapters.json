@@ -1,0 +1,104 @@
+[
+  {
+    "id": "01",
+    "title": "Kernel boundaries and hardware",
+    "path": "chapters/01.md",
+    "group": "Core"
+  },
+  {
+    "id": "02",
+    "title": "Execution, scheduling and communication",
+    "path": "chapters/02.md",
+    "group": "Core"
+  },
+  {
+    "id": "03",
+    "title": "Address translation and memory pressure",
+    "path": "chapters/03.md",
+    "group": "Core"
+  },
+  {
+    "id": "04",
+    "title": "Naming, storage and crash consistency",
+    "path": "chapters/04.md",
+    "group": "Core"
+  },
+  {
+    "id": "05",
+    "title": "Device interaction and asynchronous I/O",
+    "path": "chapters/05.md",
+    "group": "Core"
+  },
+  {
+    "id": "06",
+    "title": "Resource dependencies and liveness",
+    "path": "chapters/06.md",
+    "group": "Core"
+  },
+  {
+    "id": "07",
+    "title": "Isolation from virtual machines to containers",
+    "path": "chapters/07.md",
+    "group": "Core"
+  },
+  {
+    "id": "08",
+    "title": "Scaling across cores and machines",
+    "path": "chapters/08.md",
+    "group": "Core"
+  },
+  {
+    "id": "09",
+    "title": "Protection and security engineering",
+    "path": "chapters/09.md",
+    "group": "Core"
+  },
+  {
+    "id": "10",
+    "title": "Unix, Linux and Android in practice",
+    "path": "chapters/10.md",
+    "group": "Core"
+  },
+  {
+    "id": "11",
+    "title": "Windows NT architecture and interfaces",
+    "path": "chapters/11.md",
+    "group": "Core"
+  },
+  {
+    "id": "12",
+    "title": "Designing and measuring an OS",
+    "path": "chapters/12.md",
+    "group": "Core"
+  },
+  {
+    "id": "13",
+    "title": "Further reading and exam synthesis",
+    "path": "chapters/13.md",
+    "group": "Core"
+  },
+  {
+    "id": "b01",
+    "title": "Historical: multimedia scheduling",
+    "path": "chapters/b01.md",
+    "group": "Historical bonus"
+  },
+  {
+    "id": "b02",
+    "title": "Historical: optical media and display controllers",
+    "path": "chapters/b02.md",
+    "group": "Historical bonus"
+  },
+  {
+    "id": "b03",
+    "title": "Historical: Windows Vista and Windows 8.1",
+    "path": "chapters/b03.md",
+    "group": "Historical bonus"
+  },
+  {
+    "id": "b04",
+    "title": "Historical: segmented memory and Multics",
+    "path": "chapters/b04.md",
+    "group": "Historical bonus"
+  }
+]
